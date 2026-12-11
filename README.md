@@ -25,9 +25,3 @@ The compiled plugin will be in the `build/` directory.
 3. The result is saved with `POST /api/v1/user`.
 
 The requests use the access token of the current session, so the logged-in user needs the right to edit users.
-
-## Development
-
-```bash
-node --test tests/copy-user-rights.test.cjs
-```
