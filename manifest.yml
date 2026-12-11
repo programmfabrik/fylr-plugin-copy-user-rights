@@ -5,8 +5,8 @@ plugin:
     de-DE: Benutzerrechte kopieren
     en-US: Copy user rights
   info:
-    de-DE: Grundgerüst für das Kopieren von Benutzerrechten.
-    en-US: Skeleton for copying user rights.
+    de-DE: Kopiert Benutzergruppen und Systemrechte eines Benutzers auf einen anderen.
+    en-US: Copies the user groups and system rights of one user to another.
   l10n: l10n/copy-user-rights.csv
   webfrontend:
     url: copy-user-rights.js

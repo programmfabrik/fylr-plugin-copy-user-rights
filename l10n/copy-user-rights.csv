@@ -6,7 +6,5 @@ copyuserrightsbutton.text,Rechte kopieren,Copy rights
 copyuserrightsbutton.tooltip,Rechte des ausgewählten Benutzers kopieren,Copy the selected user's rights
 copyuserrightsbutton.error,Die Benutzerrechte konnten nicht kopiert werden.,The user rights could not be copied.
 copyuserrightsbutton.select_user,Bitte wählen Sie einen Quellnutzer aus.,Please select a source user.
-copyuserrightsbutton.not_implemented,Das Kopieren der Benutzerrechte ist noch nicht implementiert.,Copying user rights has not been implemented yet.
 copyuserrightsbutton.load_error,Die Benutzerdaten konnten nicht geladen werden.,The user data could not be loaded.
-copyuserrightsbutton.loaded,Die Benutzerdaten wurden geladen. Es wurden noch keine Rechte geändert.,The user data was loaded. No rights have been changed yet.
 copyuserrightsbutton.copied,Die Benutzerrechte wurden kopiert. Die Seite wird neu geladen.,The user rights have been copied. The page will be reloaded.
