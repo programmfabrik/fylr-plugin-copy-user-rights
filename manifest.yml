@@ -1,0 +1,14 @@
+plugin:
+  name: copy-user-rights
+  version: "1"
+  displayname:
+    de-DE: Benutzerrechte kopieren
+    en-US: Copy user rights
+  info:
+    de-DE: Grundgerüst für das Kopieren von Benutzerrechten.
+    en-US: Skeleton for copying user rights.
+  l10n: l10n/copy-user-rights.csv
+  webfrontend:
+    url: copy-user-rights.js
+
+base_url_prefix: "webfrontend"

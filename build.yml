@@ -1,0 +1,8 @@
+server:
+  install:
+    - l10n
+
+webfrontend:
+  bundles:
+    - sources:
+        - webfrontend/CopyUserRights.coffee
